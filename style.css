@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+/* HEADER */
+header {
+    background: #c8e6c9;
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #1b5e20;
+}
+
+.subtitle {
+    margin-top: 0.3rem;
+    font-size: 1.2rem;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2.5rem;
+}
+
+h2 {
+    color: #2e7d32;
+    border-bottom: 3px solid #81c784;
+    width: fit-content;
+    padding-bottom: 4px;
+}
+
+/* PROJECTS GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: #1b5e20;
+    border: 2px solid #81c784;
+    border-radius: 15px;
+    padding: 1.5rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 15px #81c784;
+}
+
+.project-img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.project-card h3 {
+    margin: 0.5rem 0;
+    color: #c8e6c9;
+}
+
+/* TAGS */
+.tags {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tags span {
+    background: #81c784;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    color: #1b5e20;
+}
+
+/* EDUCATION CARD */
+.edu-box {
+    background: #dcedc8;
+    padding: 1.2rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+/* FOOTER */
+footer {
+    background: #c8e6c9;
+    text-align: center;
+    padding: 1.2rem;
+    margin-top: 2rem;
+    color: #1b5e20;
+}
